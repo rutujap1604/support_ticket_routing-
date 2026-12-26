@@ -23,7 +23,7 @@ def schedule(tasks):
 assert schedule({"A": ["B"], "B": ["A"]}) is None
 assert schedule({}) == []
 assert schedule({"A": ["A"]}) is None
-print("all test cases passed2")
+print("ll test cases passed2")
 
 
 
